@@ -1,0 +1,16 @@
+{
+  "type": "micro",
+  "wake_word": "Ei Eduardo",
+  "author": "Eduardo",
+  "website": "https://github.com/eduardoinjection/microwakeword-ei-eduardo",
+  "model": "ei_eduardo.tflite",
+  "trained_languages": ["pt"],
+  "version": 2,
+  "micro": {
+    "probability_cutoff": 0.72,
+    "sliding_window_size": 8,
+    "feature_step_size": 10,
+    "tensor_arena_size": 22860,
+    "minimum_esphome_version": "2024.7.0"
+  }
+}
